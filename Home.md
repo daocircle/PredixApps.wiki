@@ -2,6 +2,6 @@
 
 This is a public wiki to share ideas, sample codes, and issues for developers creating PredixApps.
 
-## Compiling Predix Machine SDK samples.
+[Compile Predix Machine SDK Samples](https://github.com/daocircle/PredixApps/wiki/Compiling-Predix-Machine-SDK-samples)
 
 
